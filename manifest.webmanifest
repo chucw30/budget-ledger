@@ -1,0 +1,18 @@
+{
+  "name": "個人預算記帳",
+  "short_name": "預算記帳",
+  "description": "個人預算節奏控管與自動化記帳系統（Google Sheet 雲端私有資料庫）",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
